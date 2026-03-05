@@ -1,0 +1,758 @@
+{
+  "input": {
+    "method": "both",
+    "L": 8,
+    "N": 1024,
+    "word_bytes": 4,
+    "objective": "energy",
+    "seed": 7,
+    "random_samples": 40,
+    "population_size": 20,
+    "generations": 8,
+    "elite_count": 4,
+    "crossover_rate": 0.7,
+    "mutation_prob": 0.35,
+    "include_seed_mapping": true
+  },
+  "results": {
+    "random": {
+      "method": "random",
+      "best": {
+        "score": 3588208.705536,
+        "evaluation": {
+          "valid_mapping": true,
+          "violations": [],
+          "total_energy_pj": 3588208.64,
+          "total_cycles": 65536,
+          "bottleneck": "compute",
+          "energy_breakdown_pj": {
+            "storage_total": 2988441.6,
+            "network_total": 35389.44,
+            "compute_total": 564377.6,
+            "storage@rf": 39321.600000000006,
+            "storage@scratchpad": 0.0,
+            "storage@hbm": 2949120.0
+          },
+          "cycles_breakdown": {
+            "compute": 65536.0,
+            "network": 2307.0,
+            "memory@rf": 768.0,
+            "memory@scratchpad": 0.0,
+            "memory@hbm": 4608.0
+          },
+          "memory_access": {
+            "rf": {
+              "x": {
+                "footprint_elements": 1.0,
+                "raw_read": 16384.0,
+                "raw_write": 0.0,
+                "effective_read": 16384.0,
+                "effective_write": 0.0,
+                "effective_bytes": 65536.0
+              },
+              "ksh0": {
+                "footprint_elements": 8.0,
+                "raw_read": 65536.0,
+                "raw_write": 0.0,
+                "effective_read": 65536.0,
+                "effective_write": 0.0,
+                "effective_bytes": 262144.0
+              },
+              "ksh1": {
+                "footprint_elements": 8.0,
+                "raw_read": 65536.0,
+                "raw_write": 0.0,
+                "effective_read": 65536.0,
+                "effective_write": 0.0,
+                "effective_bytes": 262144.0
+              },
+              "y": {
+                "footprint_elements": 1.0,
+                "raw_read": 8192.0,
+                "raw_write": 8192.0,
+                "effective_read": 8192.0,
+                "effective_write": 8192.0,
+                "effective_bytes": 65536.0
+              },
+              "u0": {
+                "footprint_elements": 8.0,
+                "raw_read": 8192.0,
+                "raw_write": 8192.0,
+                "effective_read": 8192.0,
+                "effective_write": 8192.0,
+                "effective_bytes": 65536.0
+              },
+              "u1": {
+                "footprint_elements": 8.0,
+                "raw_read": 8192.0,
+                "raw_write": 8192.0,
+                "effective_read": 8192.0,
+                "effective_write": 8192.0,
+                "effective_bytes": 65536.0
+              }
+            },
+            "scratchpad": {
+              "x": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "ksh0": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "ksh1": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "y": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "u0": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "u1": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              }
+            },
+            "hbm": {
+              "x": {
+                "footprint_elements": 8192.0,
+                "raw_read": 16384.0,
+                "raw_write": 0.0,
+                "effective_read": 16384.0,
+                "effective_write": 0.0,
+                "effective_bytes": 65536.0
+              },
+              "ksh0": {
+                "footprint_elements": 65536.0,
+                "raw_read": 65536.0,
+                "raw_write": 0.0,
+                "effective_read": 65536.0,
+                "effective_write": 0.0,
+                "effective_bytes": 262144.0
+              },
+              "ksh1": {
+                "footprint_elements": 65536.0,
+                "raw_read": 65536.0,
+                "raw_write": 0.0,
+                "effective_read": 65536.0,
+                "effective_write": 0.0,
+                "effective_bytes": 262144.0
+              },
+              "y": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "u0": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "u1": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              }
+            }
+          },
+          "network": {
+            "transfer_bytes": 589824.0,
+            "weighted_hop_bytes": 1769472.0,
+            "avg_hops": 3.0,
+            "cycles": 2307.0,
+            "energy_pj": 35389.44,
+            "transfer_elements": 147456.0
+          },
+          "compute": {
+            "mod_mul": {
+              "count": 131072.0,
+              "unit_type": "mod_mul",
+              "active_clusters": 1.0,
+              "active_units": 2.0,
+              "energy_pj": 458752.0,
+              "cycles": 65536.0
+            },
+            "mod_add": {
+              "count": 131072.0,
+              "unit_type": "mod_add",
+              "active_clusters": 1.0,
+              "active_units": 2.0,
+              "energy_pj": 104857.6,
+              "cycles": 65536.0
+            },
+            "ntt": {
+              "count": 56.0,
+              "unit_type": "ntt",
+              "active_clusters": 1.0,
+              "active_units": 1.0,
+              "energy_pj": 672.0,
+              "cycles": 224.0
+            },
+            "intt": {
+              "count": 8.0,
+              "unit_type": "ntt",
+              "active_clusters": 1.0,
+              "active_units": 1.0,
+              "energy_pj": 96.0,
+              "cycles": 32.0
+            }
+          },
+          "metadata": {
+            "constraint_metrics": {
+              "spatial_product@rf": 1,
+              "spatial_product@scratchpad": 1,
+              "spatial_product@noc": 1,
+              "spatial_product@hbm": 1,
+              "footprint_bytes@rf": 136,
+              "footprint_bytes@scratchpad": 0,
+              "footprint_bytes@hbm": 557056,
+              "compute_parallelism_need@mod_mul": 1,
+              "compute_parallelism_avail@mod_mul": 2,
+              "compute_parallelism_need@mod_add": 1,
+              "compute_parallelism_avail@mod_add": 2,
+              "compute_parallelism_need@ntt": 1,
+              "compute_parallelism_avail@ntt": 1,
+              "compute_parallelism_need@intt": 1,
+              "compute_parallelism_avail@intt": 1
+            },
+            "assumptions": [
+              "A_read/A_write derived from footprint x outer temporal iterations x access multiplicity.",
+              "Bypass bit b[t,l]=0 directly zeros effective accesses at level l.",
+              "Total cycles uses roofline-style max(compute, memory, network)."
+            ]
+          }
+        },
+        "mapping": {
+          "factorization": {
+            "i@rf": 1,
+            "i@scratchpad": 1,
+            "i@noc": 1,
+            "i@hbm": 8,
+            "j@rf": 8,
+            "j@scratchpad": 1,
+            "j@noc": 1,
+            "j@hbm": 1,
+            "k@rf": 1,
+            "k@scratchpad": 8,
+            "k@noc": 1,
+            "k@hbm": 128
+          },
+          "permutation": {
+            "rf": [
+              "i",
+              "k",
+              "j"
+            ],
+            "scratchpad": [
+              "k",
+              "j",
+              "i"
+            ],
+            "noc": [
+              "k",
+              "j",
+              "i"
+            ],
+            "hbm": [
+              "j",
+              "k",
+              "i"
+            ]
+          },
+          "spatial": {
+            "i@rf": "temporal",
+            "j@rf": "temporal",
+            "k@rf": "temporal",
+            "i@scratchpad": "temporal",
+            "j@scratchpad": "temporal",
+            "k@scratchpad": "temporal",
+            "i@noc": "temporal",
+            "j@noc": "temporal",
+            "k@noc": "temporal",
+            "i@hbm": "temporal",
+            "j@hbm": "temporal",
+            "k@hbm": "temporal"
+          },
+          "bypass": {
+            "x@rf": true,
+            "x@scratchpad": false,
+            "x@noc": false,
+            "x@hbm": true,
+            "ksh0@rf": true,
+            "ksh0@scratchpad": false,
+            "ksh0@noc": false,
+            "ksh0@hbm": true,
+            "ksh1@rf": true,
+            "ksh1@scratchpad": false,
+            "ksh1@noc": false,
+            "ksh1@hbm": true,
+            "y@rf": true,
+            "y@scratchpad": false,
+            "y@noc": false,
+            "y@hbm": false,
+            "u0@rf": true,
+            "u0@scratchpad": false,
+            "u0@noc": false,
+            "u0@hbm": false,
+            "u1@rf": true,
+            "u1@scratchpad": false,
+            "u1@noc": false,
+            "u1@hbm": false
+          },
+          "compute_binding": {
+            "mod_mul": "mod_mul",
+            "mod_add": "mod_add",
+            "ntt": "ntt",
+            "intt": "ntt"
+          },
+          "metadata": {
+            "sampled": "random"
+          }
+        }
+      },
+      "total_evaluated": 40,
+      "valid_count": 31,
+      "invalid_count": 9,
+      "history_best_score": [
+        4818974.785536,
+        3728455.745536,
+        3728455.745536,
+        3728455.745536,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3666851.9055359997,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3649812.545536,
+        3588208.705536,
+        3588208.705536,
+        3588208.705536,
+        3588208.705536
+      ],
+      "metadata": {
+        "num_samples": 40,
+        "seed": 7
+      }
+    },
+    "evolutionary": {
+      "method": "evolutionary",
+      "best": {
+        "score": 3588208.656384,
+        "evaluation": {
+          "valid_mapping": true,
+          "violations": [],
+          "total_energy_pj": 3588208.64,
+          "total_cycles": 16384,
+          "bottleneck": "compute",
+          "energy_breakdown_pj": {
+            "storage_total": 2988441.6,
+            "network_total": 35389.44,
+            "compute_total": 564377.6,
+            "storage@rf": 39321.600000000006,
+            "storage@scratchpad": 0.0,
+            "storage@hbm": 2949120.0
+          },
+          "cycles_breakdown": {
+            "compute": 16384.0,
+            "network": 2307.0,
+            "memory@rf": 768.0,
+            "memory@scratchpad": 0.0,
+            "memory@hbm": 4608.0
+          },
+          "memory_access": {
+            "rf": {
+              "x": {
+                "footprint_elements": 256.0,
+                "raw_read": 16384.0,
+                "raw_write": 0.0,
+                "effective_read": 16384.0,
+                "effective_write": 0.0,
+                "effective_bytes": 65536.0
+              },
+              "ksh0": {
+                "footprint_elements": 256.0,
+                "raw_read": 65536.0,
+                "raw_write": 0.0,
+                "effective_read": 65536.0,
+                "effective_write": 0.0,
+                "effective_bytes": 262144.0
+              },
+              "ksh1": {
+                "footprint_elements": 256.0,
+                "raw_read": 65536.0,
+                "raw_write": 0.0,
+                "effective_read": 65536.0,
+                "effective_write": 0.0,
+                "effective_bytes": 262144.0
+              },
+              "y": {
+                "footprint_elements": 256.0,
+                "raw_read": 8192.0,
+                "raw_write": 8192.0,
+                "effective_read": 8192.0,
+                "effective_write": 8192.0,
+                "effective_bytes": 65536.0
+              },
+              "u0": {
+                "footprint_elements": 128.0,
+                "raw_read": 8192.0,
+                "raw_write": 8192.0,
+                "effective_read": 8192.0,
+                "effective_write": 8192.0,
+                "effective_bytes": 65536.0
+              },
+              "u1": {
+                "footprint_elements": 128.0,
+                "raw_read": 8192.0,
+                "raw_write": 8192.0,
+                "effective_read": 8192.0,
+                "effective_write": 8192.0,
+                "effective_bytes": 65536.0
+              }
+            },
+            "scratchpad": {
+              "x": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "ksh0": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "ksh1": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "y": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "u0": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "u1": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              }
+            },
+            "hbm": {
+              "x": {
+                "footprint_elements": 2048.0,
+                "raw_read": 16384.0,
+                "raw_write": 0.0,
+                "effective_read": 16384.0,
+                "effective_write": 0.0,
+                "effective_bytes": 65536.0
+              },
+              "ksh0": {
+                "footprint_elements": 16384.0,
+                "raw_read": 65536.0,
+                "raw_write": 0.0,
+                "effective_read": 65536.0,
+                "effective_write": 0.0,
+                "effective_bytes": 262144.0
+              },
+              "ksh1": {
+                "footprint_elements": 16384.0,
+                "raw_read": 65536.0,
+                "raw_write": 0.0,
+                "effective_read": 65536.0,
+                "effective_write": 0.0,
+                "effective_bytes": 262144.0
+              },
+              "y": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "u0": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              },
+              "u1": {
+                "footprint_elements": 0.0,
+                "raw_read": 0.0,
+                "raw_write": 0.0,
+                "effective_read": 0.0,
+                "effective_write": 0.0,
+                "effective_bytes": 0.0
+              }
+            }
+          },
+          "network": {
+            "transfer_bytes": 589824.0,
+            "weighted_hop_bytes": 1769472.0,
+            "avg_hops": 3.0,
+            "cycles": 2307.0,
+            "energy_pj": 35389.44,
+            "transfer_elements": 147456.0
+          },
+          "compute": {
+            "mod_mul": {
+              "count": 131072.0,
+              "unit_type": "mod_mul",
+              "active_clusters": 4.0,
+              "active_units": 8.0,
+              "energy_pj": 458752.0,
+              "cycles": 16384.0
+            },
+            "mod_add": {
+              "count": 131072.0,
+              "unit_type": "mod_add",
+              "active_clusters": 4.0,
+              "active_units": 8.0,
+              "energy_pj": 104857.6,
+              "cycles": 16384.0
+            },
+            "ntt": {
+              "count": 56.0,
+              "unit_type": "ntt",
+              "active_clusters": 4.0,
+              "active_units": 4.0,
+              "energy_pj": 672.0,
+              "cycles": 56.0
+            },
+            "intt": {
+              "count": 8.0,
+              "unit_type": "ntt",
+              "active_clusters": 4.0,
+              "active_units": 4.0,
+              "energy_pj": 96.0,
+              "cycles": 8.0
+            }
+          },
+          "metadata": {
+            "constraint_metrics": {
+              "spatial_product@rf": 1,
+              "spatial_product@scratchpad": 1,
+              "spatial_product@noc": 4,
+              "spatial_product@hbm": 1,
+              "footprint_bytes@rf": 5120,
+              "footprint_bytes@scratchpad": 0,
+              "footprint_bytes@hbm": 139264,
+              "compute_parallelism_need@mod_mul": 1,
+              "compute_parallelism_avail@mod_mul": 2,
+              "compute_parallelism_need@mod_add": 1,
+              "compute_parallelism_avail@mod_add": 2,
+              "compute_parallelism_need@ntt": 1,
+              "compute_parallelism_avail@ntt": 1,
+              "compute_parallelism_need@intt": 1,
+              "compute_parallelism_avail@intt": 1
+            },
+            "assumptions": [
+              "A_read/A_write derived from footprint x outer temporal iterations x access multiplicity.",
+              "Bypass bit b[t,l]=0 directly zeros effective accesses at level l.",
+              "Total cycles uses roofline-style max(compute, memory, network)."
+            ]
+          }
+        },
+        "mapping": {
+          "factorization": {
+            "i@rf": 2,
+            "i@scratchpad": 1,
+            "i@noc": 4,
+            "i@hbm": 1,
+            "j@rf": 1,
+            "j@scratchpad": 1,
+            "j@noc": 1,
+            "j@hbm": 8,
+            "k@rf": 128,
+            "k@scratchpad": 1,
+            "k@noc": 1,
+            "k@hbm": 8
+          },
+          "permutation": {
+            "rf": [
+              "i",
+              "k",
+              "j"
+            ],
+            "scratchpad": [
+              "i",
+              "k",
+              "j"
+            ],
+            "noc": [
+              "k",
+              "j",
+              "i"
+            ],
+            "hbm": [
+              "k",
+              "j",
+              "i"
+            ]
+          },
+          "spatial": {
+            "i@rf": "temporal",
+            "j@rf": "temporal",
+            "k@rf": "temporal",
+            "i@scratchpad": "temporal",
+            "j@scratchpad": "temporal",
+            "k@scratchpad": "temporal",
+            "i@noc": "spatial_y",
+            "j@noc": "temporal",
+            "k@noc": "temporal",
+            "i@hbm": "temporal",
+            "j@hbm": "temporal",
+            "k@hbm": "temporal"
+          },
+          "bypass": {
+            "x@rf": true,
+            "x@scratchpad": false,
+            "x@noc": false,
+            "x@hbm": true,
+            "ksh0@rf": true,
+            "ksh0@scratchpad": false,
+            "ksh0@noc": false,
+            "ksh0@hbm": true,
+            "ksh1@rf": true,
+            "ksh1@scratchpad": false,
+            "ksh1@noc": false,
+            "ksh1@hbm": true,
+            "y@rf": true,
+            "y@scratchpad": false,
+            "y@noc": false,
+            "y@hbm": false,
+            "u0@rf": true,
+            "u0@scratchpad": false,
+            "u0@noc": false,
+            "u0@hbm": false,
+            "u1@rf": true,
+            "u1@scratchpad": false,
+            "u1@noc": false,
+            "u1@hbm": false
+          },
+          "compute_binding": {
+            "mod_mul": "mod_mul",
+            "mod_add": "mod_add",
+            "ntt": "ntt",
+            "intt": "ntt"
+          },
+          "metadata": {
+            "crossed": "yes"
+          }
+        }
+      },
+      "total_evaluated": 160,
+      "valid_count": 158,
+      "invalid_count": 2,
+      "history_best_score": [
+        3651123.216384,
+        3630151.696384,
+        3609180.192768,
+        3609180.176384,
+        3588208.705536,
+        3588208.656384,
+        3588208.656384,
+        3588208.656384
+      ],
+      "metadata": {
+        "population_size": 20,
+        "generations": 8,
+        "elite_count": 4,
+        "crossover_rate": 0.7,
+        "seed": 7
+      }
+    }
+  },
+  "best": {
+    "method": "evolutionary",
+    "score": 3588208.656384
+  }
+}
